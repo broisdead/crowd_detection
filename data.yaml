@@ -1,0 +1,13 @@
+train: /Users/aiyan/Desktop/crowd/crowd_model/train/images
+val: /Users/aiyan/Desktop/crowd/crowd_model/valid/images
+test: /Users/aiyan/Desktop/crowd/crowd_model/test/images
+
+nc: 1
+names: ['people']
+
+roboflow:
+  workspace: ai-qp5fk
+  project: crowd_detect_count
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ai-qp5fk/crowd_detect_count/dataset/2
